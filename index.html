@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <title>عالم كرة السلة</title>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+</head>
+<body onload="welcomeGreeting()">
+
+    <header class="nba-nav">
+        <div class="logo"><i class="fa fa-dribbble"></i> BASKETBALL</div>
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#history">تاريخ اللعبة</a></li>
+                <li><a href="#stats">إحصائيات</a></li>
+                <li><a href="#conclusion">الخاتمة</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- القسم الرئيسي -->
+    <section id="home" class="hero-bball">
+        <h1 id="main-text">سحر الرميات الثلاثية</h1>
+        <p id="sub-text">كرة السلة ليست مجرد رياضة، بل هي فن السيطرة على الوقت والجاذبية.</p>
+        <button class="bball-btn" onclick="changeQuote()">احصل على حكمة رياضية</button>
+    </section>
+
+    <!-- قسم التاريخ -->
+    <section id="history" class="info-section">
+        <h2>نشأة اللعبة</h2>
+        <p>بدأت كرة السلة في عام 1891 على يد الدكتور جيمس نايسميث، حيث كانت تُلعب في البداية بسلال خوخ حقيقية! تطورت اللعبة لتصبح اليوم واحدة من أكثر الرياضات شعبية وحماساً في العالم.</p>
+    </section>
+
+    <!-- قسم الجدول (إحصائيات) -->
+    <section id="stats" class="table-section">
+        <h2>أرقام قياسية في كرة السلة</h2>
+        <table class="bball-table">
+            <thead>
+                <tr>
+                    <th>الفئة</th>
+                    <th>الرقم القياسي</th>
+                    <th>صاحب الرقم</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>الأكثر تسجيلاً للنقاط</td>
+                    <td>40,000+ نقطة</td>
+                    <td>ليبرون جيمس</td>
+                </tr>
+                <tr>
+                    <td>الأكثر فوزاً بالبطولات</td>
+                    <td>11 حلقة</td>
+                    <td>بيل راسل</td>
+                </tr>
+                <tr>
+                    <td>أطول رمية ناجحة</td>
+                    <td>113 قدم</td>
+                    <td>جوشوا رودريغيز</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- خاتمة الموقع (بدلاً من تواصل معي) -->
+    <footer id="conclusion" class="footer-section">
+        <h2>خاتمة الموقع</h2>
+        <p>في نهاية رحلتنا في ملاعب كرة السلة، نجد أن هذه الرياضة تعلمنا الصبر، العمل الجماعي، والإصرار على الهدف حتى الرمق الأخير.</p>
+        <p class="final-note">تم تصميم هذا الموقع بكل شغف لنقل روح الحماس الرياضي إليكم.</p>
+        <div class="social-icons">
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-twitter"></i>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
